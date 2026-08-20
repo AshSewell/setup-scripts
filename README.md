@@ -1,0 +1,1 @@
+```irm https://raw.githubusercontent.com/AshSewell/setup-scripts/refs/heads/main/setup.ps1 | iex```
