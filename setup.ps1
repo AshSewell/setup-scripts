@@ -9,18 +9,16 @@ function InstallApps {
     winget install --id Git.Git -e --source winget
 
     # VS Code
-    winget install -e --id Microsoft.VisualStudioCode --custom '/MERGETASKS="addcontextmenufiles,addcontextmenufolders"'
+    winget install -e --id Microsoft.VisualStudioCode --custom '/MERGETASKS="addcontextmenufiles,addcontextmenufolders"' --source winget
 
     # Visual Studio
-    winget install --id Microsoft.VisualStudio.2022.Community --custom "--wait --add Microsoft.VisualStudio.Workload.NativeGame --includeRecommended"
+    winget install --id Microsoft.VisualStudio.2022.Community --custom "--wait --add Microsoft.VisualStudio.Workload.NativeGame --includeRecommended" --source winget
 
     # WizTree
-    winget install AntibodySoftware.WizTree
+    winget install --id AntibodySoftware.WizTree --source winget
 
     # Perforce
-    winget install -e --id Perforce.P4V --installer-type exe --silent --accept-package-agreements --accept-source-agreements --custom "REMOVEAPPS=P4ADMIN"
-    p4 set P4USER=Dev
-    p4 set P4PORT=Domus:1666
+    winget install -e --id Perforce.P4V --installer-type exe --silent --accept-package-agreements --accept-source-agreements --custom "REMOVEAPPS=P4ADMIN" --source winget
 
     # VNC
     
@@ -38,13 +36,13 @@ function InstallApps {
     $vncParams = $vncParams -join ' '
 
     winget install --id GlavSoft.TightVNC -e --override "/qn /norestart $vncParams"
-    winget install RealVNC.VNCViewer
+    winget install --id RealVNC.VNCViewer --source winget
 
     # Chrome 
-    winget install Google.Chrome
+    winget install --id Google.Chrome --source winget
 
     # Chrome 
-    winget install EpicGames.EpicGamesLauncher
+    winget install --id EpicGames.EpicGamesLauncher --source winget
 
     echo "Done :)"
 }
