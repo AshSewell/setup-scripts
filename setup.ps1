@@ -26,10 +26,10 @@ function InstallApps {
     # Just install the server component, don't need the client
     $vncParams.Add('ADDLOCAL="Server"') > $null
 
-    $vncParams.Add('SET_USEVNCAUTHENTICATION=0') > $null
+    $vncParams.Add('SET_USEVNCAUTHENTICATION=1') > $null
     $vncParams.Add('VALUE_OF_USEVNCAUTHENTICATION=0') > $null
     $vncParams.Add('SET_PASSWORD=0') > $null
-    $vncParams.Add('SET_USECONTROLAUTHENTICATION=0') > $null
+    $vncParams.Add('SET_USECONTROLAUTHENTICATION=1') > $null
     $vncParams.Add('VALUE_OF_USECONTROLAUTHENTICATION=0') > $null
     $vncParams.Add('SET_CONTROLPASSWORD=0') > $null
     $vncParams.Add('VIEWER_ASSOCIATE_VNC_EXTENSION=0') > $null
