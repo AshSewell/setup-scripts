@@ -22,6 +22,7 @@ function InstallApps {
 
     # VNC
     
+    $vncParams = New-Object System.Collections.ArrayList
     # Just install the server component, don't need the client
     $vncParams.Add('ADDLOCAL="Server"') > $null
 
