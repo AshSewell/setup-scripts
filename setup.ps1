@@ -37,7 +37,7 @@ function InstallApps {
     $vncParams = $vncParams -join ' '
 
     winget install --id GlavSoft.TightVNC -e --override "/qn /norestart $vncParams"
-    winget install --id RealVNC.VNCViewer --source winget
+   winget install --id RealVNC.VNCConnect.Viewer -e --source winget
 
     # Chrome 
     winget install --id Google.Chrome --source winget
